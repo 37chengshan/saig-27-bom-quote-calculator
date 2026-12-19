@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/icon.svg" width="64" alt=""></p>
 <h1 align="center">物料清单和报价自动核算</h1>
 
-[在线体验](https://print.citygenius.top/?tab=quote) · [数命平台总站](https://hub.citygenius.top/) · [一页说明](docs/一页说明.md)
+[在线体验](https://print.citygenius.top/?tab=quote) · [数命平台总站](https://hub.citygenius.top/) · [演示视频](https://c.wss.ink/f/ms8cq9yp1vh) · [架构图](docs/architecture.png) · [一页说明](docs/一页说明.md)
 
 报价人员导入物料清单后，可按点位核算金额，定位漏项，并导出修正后的报价。
 
@@ -12,6 +12,10 @@
 2. 金额核对。按分四舍五入，将人民币大写与含税总额对照。示例未税金额为 10,418.40 元，税率 6%，税额 625.10 元，合计 11,043.50 元。
 
 3. 点位核对。按点位编号匹配物料和价格表，列出漏项及原因。10 组各 5 处错漏样本和 1 组 9 处错漏样本可重复演练。历史报价在本机处理，不上传至公开演示站。
+
+## 多人同时访问
+
+每位访问者的报价单在当前页面独立编辑，可同时核算、核对和导出。同一份样例的修改不会同步给其他人，刷新前请先导出。
 
 ## 交付内容
 
