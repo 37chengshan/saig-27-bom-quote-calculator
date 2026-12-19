@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/icon.svg" width="64" alt=""></p>
 <h1 align="center">物料清单和报价自动核算</h1>
 
-[在线体验](https://print.citygenius.top/?tab=quote) · [数命平台总站](https://hub.citygenius.top/) · [演示视频](https://c.wss.ink/f/ms8cq9yp1vh) · [架构图](docs/architecture.png) · [一页说明](docs/一页说明.md)
+[在线体验](https://print.citygenius.top/?tab=quote&v=4d08f4036a74) · [数命平台总站](https://hub.citygenius.top/) · [演示视频](https://c.wss.ink/f/ms8cq9yp1vh) · [架构图](docs/architecture.png) · [一页说明](docs/一页说明.md)
 
 报价人员导入物料清单后，可按点位核算金额，定位漏项，并导出修正后的报价。
 
